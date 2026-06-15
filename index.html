@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turismo de Puerto Rico</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Feria de Turismo JVM</h1>
+        <p>Esta página web está dedicada a los estudiantes del JMV</p>
+    </header>
+
+    <nav class="menu">
+        <a href="#inicio">Inicio |</a>
+        <a href="#destino">Destino |</a>
+        <a href="#oferta">Oferta |</a>
+        <a href="#experiencias">Experiencias |</a>
+        <a href="#opinion">Opinión |</a>
+    </nav>
+
+    <main>
+        <section id="inicio">
+            <h2>Inicio</h2>
+            <p>Descubre nuestra página de Puerto Rico.</p>
+            <figure>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr_ml6eXg57Y_V901c53yzBlzUnZ4nC699Ig&s.jpg" alt="Paisaje turístico de Puerto Rico" width="500"> 
+                <figcaption>Descubre mas de este hermoso pais</figcaption>
+            </figure>
+        </section>
+
+        <section id="destino">
+            <h2>Destino</h2>
+            <p>Descubre los increíbles sitios turísticos de PR.</p>
+            <figure>
+                <img src="https://media.gq.com.mx/photos/5d9209e6c9f849000966b90b/16:9/w_2560%2Cc_limit/GettyImages-1016263090.jpg" alt="Paisaje turístico de Puerto Rico" width="500">
+                <figcaption>Vista este hermoso archipiélago</figcaption>
+            </figure>
+        </section>
+
+        <section id="oferta">
+            <h2>Oferta</h2>
+            <p>Conoce nuestras promociones especiales para estudiantes.</p>
+            <figure>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHrKlnGjgWxiOi_G82YDqGqY7IHHknSXQOsQ&s.jpg" alt="Estudiantes disfrutando en Puerto Rico" width="500">
+                <figcaption>Aprovecha la oferta antes de termine.</figcaption>
+            </figure>
+        </section>
+
+        <section id="experiencias">
+            <h2>Experiencias</h2>
+            <p>Mira lo que otros estudiantes han vivido en sus viajes.</p>            
+            <figure>
+                <img src="https://images.trvl-media.com/place/6116678/320c3371-2d03-4d18-91ab-50fe51eb190c.jpg" alt="Estudiantes disfrutando en Puerto Rico" width="500">
+                <figcaption>Vista de una de nuestras hermosas playas en Puerto Rico.</figcaption>
+            </figure>
+        </section>
+
+        <section id="opinion">
+            <h2>Danos tu opinión</h2>
+            <form action="#" method="POST">
+                <div>
+                    <label for="nombre">Tu nombre:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required>
+                </div>
+                <br>
+                <div>
+                    <label for="pais">Selecciona el país:</label>
+                    <select id="pais" name="pais" required>
+                        <option value="" disabled selected>-- Selecciona un país --</option>
+                        <option value="francia">Francia (Paris)</option>
+                        <option value="indonesia">Indonesia (Bali)</option>
+                        <option value="ecuador">Ecuador</option>
+                        <option value="otro">Otro destino</option>
+                    </select>
+                </div>
+                <br>
+                <div>
+                    <label for="comentario">Tu opinión:</label><br>
+                    <textarea id="comentario" name="comentario" rows="5" placeholder="Escribe aquí qué fue lo que más te gustó o tus recomendaciones"></textarea>
+                </div>
+                <br>
+                <div>
+                    <button type="submit">Enviar opinión</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Feria de Turismo JVM</p>
+    </footer>
+</body>
+</html>
